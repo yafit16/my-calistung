@@ -1,0 +1,1510 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <style>
+        /*=====================
+POPUP VIP
+=====================*/
+
+.modal{
+
+display:none;
+
+position:fixed;
+
+left:0;
+
+top:0;
+
+width:100%;
+
+height:100%;
+
+background:rgba(0,0,0,.55);
+
+justify-content:center;
+
+align-items:center;
+
+z-index:9999;
+
+}
+
+.modal-content{
+
+background:white;
+
+width:420px;
+
+max-width:90%;
+
+padding:35px;
+
+border-radius:20px;
+
+text-align:center;
+
+position:relative;
+
+animation:popup .3s ease;
+
+}
+
+@keyframes popup{
+
+from{
+
+transform:scale(.8);
+
+opacity:0;
+
+}
+
+to{
+
+transform:scale(1);
+
+opacity:1;
+
+}
+
+}
+
+.close{
+
+position:absolute;
+
+right:20px;
+
+top:15px;
+
+font-size:30px;
+
+cursor:pointer;
+
+}
+
+.payment-list{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:12px;
+
+margin:25px 0;
+
+}
+
+.pay-btn{
+
+padding:12px;
+
+border:none;
+
+background:#f4f4f4;
+
+border-radius:12px;
+
+cursor:pointer;
+
+font-size:15px;
+
+transition:.3s;
+
+}
+
+.pay-btn:hover{
+
+background:#27AE60;
+
+color:white;
+
+}
+
+.buy-now{
+
+width:100%;
+
+padding:15px;
+
+background:#27AE60;
+
+color:white;
+
+font-size:18px;
+
+border:none;
+
+border-radius:30px;
+
+cursor:pointer;
+
+margin-top:20px;
+
+transition:.3s;
+
+}
+
+.buy-now:hover{
+
+background:#219150;
+
+}
+        /*======================
+PAKET
+======================*/
+
+.pricing{
+    padding:90px 8%;
+    background:#f8fff9;
+}
+
+.pricing-container{
+    display:flex;
+    justify-content:center;
+    gap:35px;
+    flex-wrap:wrap;
+    margin-top:50px;
+}
+
+.price-card{
+    width:340px;
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+    position:relative;
+}
+
+.price-card:hover{
+    transform:translateY(-10px);
+}
+
+.price-card h3{
+    font-size:28px;
+    color:#27AE60;
+}
+
+.price-card h1{
+    margin:20px 0;
+    font-size:42px;
+}
+
+.price-card p{
+    color:#777;
+    margin-bottom:20px;
+}
+
+.price-card ul{
+    list-style:none;
+    padding:0;
+}
+
+.price-card ul li{
+    margin:14px 0;
+    font-size:16px;
+}
+
+.price-card button{
+    width:100%;
+    margin-top:25px;
+    padding:14px;
+    border:none;
+    border-radius:30px;
+    background:#27AE60;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.price-card button:hover{
+    background:#219150;
+}
+
+.vip{
+    border:3px solid gold;
+    transform:scale(1.05);
+}
+
+.vip:hover{
+    transform:scale(1.08);
+}
+
+.badge-vip{
+    position:absolute;
+    top:-15px;
+    right:20px;
+    background:gold;
+    color:black;
+    padding:8px 18px;
+    border-radius:25px;
+    font-weight:bold;
+    font-size:14px;
+}
+        .navbar{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+.navbar a{
+    text-decoration:none;
+    color:#333;
+    font-weight:600;
+    transition:.3s;
+}
+
+.navbar a:hover{
+    color:#27AE60;
+}
+
+.btn-nav{
+    background:#27AE60;
+    color:#fff !important;
+    padding:10px 20px;
+    border-radius:30px;
+}
+
+.btn-nav:hover{
+    background:#1f8b4d;
+}
+        #testimoni .card{
+    background:#fff;
+    border-radius:20px;
+    padding:25px;
+    text-align:center;
+    transition:.3s;
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+#testimoni .card:hover{
+    transform:translateY(-8px);
+}
+
+#testimoni .character{
+    font-size:60px;
+    margin-bottom:10px;
+}
+
+#testimoni p{
+    line-height:1.8;
+    color:#555;
+    font-style:italic;
+}
+        .modal{
+display:none;
+position:fixed;
+left:0;
+top:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.5);
+justify-content:center;
+align-items:center;
+z-index:999;
+}
+
+.modal-content{
+background:white;
+padding:35px;
+border-radius:20px;
+width:90%;
+max-width:420px;
+text-align:center;
+animation:pop .3s;
+}
+
+@keyframes pop{
+from{
+transform:scale(.8);
+opacity:0;
+}
+to{
+transform:scale(1);
+opacity:1;
+}
+}
+
+.close{
+float:right;
+font-size:30px;
+cursor:pointer;
+}
+
+#modalDesc{
+margin:20px 0;
+line-height:1.7;
+}
+
+.fitur-card{
+cursor:pointer;
+}
+        .character{
+    cursor:pointer;
+}
+
+.card{
+    cursor:pointer;
+}
+
+.card.speaking{
+    transform:scale(1.05);
+    box-shadow:0 15px 30px rgba(39,174,96,.3);
+}
+   .hero{
+    padding:100px 7% 70px;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:60px;
+    align-items:center;
+    background:linear-gradient(135deg,#edfff4,#fff);
+}
+
+.hero-content{
+    max-width:520px;
+}
+
+.hero-content h1{
+    font-size:42px;
+    line-height:1.2;
+    margin:15px 0;
+    color:#222;
+}
+
+.hero-content p{
+    font-size:16px;
+    color:#666;
+    line-height:1.7;
+    margin-bottom:25px;
+}
+
+.badge{
+    display:inline-block;
+    background:#E8FFF1;
+    color:#27AE60;
+    padding:6px 14px;
+    border-radius:30px;
+    font-size:14px;
+    font-weight:600;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+    align-items:center;
+    margin-top:25px;
+}
+
+.btn,
+.btn-outline{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:auto;
+    min-width:160px;
+    height:48px;
+    padding:0 24px;
+    border-radius:30px;
+    font-size:15px;
+    font-weight:600;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.btn{
+    background:#27AE60;
+    color:#fff;
+}
+
+.btn:hover{
+    transform:translateY(-2px);
+}
+
+.btn-outline{
+    border:2px solid #27AE60;
+    color:#27AE60;
+    background:#fff;
+}
+
+.btn-outline:hover{
+    background:#27AE60;
+    color:#fff;
+}
+
+.hero-rating{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-top:25px;
+    font-size:15px;
+    font-weight:600;
+}
+
+.phone{
+    width:300px;
+    height:600px;
+    background:#222;
+    border-radius:38px;
+    padding:16px;
+    margin:auto;
+    box-shadow:0 25px 50px rgba(0,0,0,.18);
+}
+
+.screen{
+    background:#fff;
+    height:100%;
+    border-radius:24px;
+    padding:18px;
+}
+
+.screen h3{
+    text-align:center;
+    color:#27AE60;
+    margin-bottom:20px;
+}
+
+.menu-item{
+    background:#F5F5F5;
+    padding:14px;
+    margin-bottom:12px;
+    border-radius:14px;
+    font-size:15px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.menu-item:hover{
+    background:#27AE60;
+    color:#fff;
+    transform:translateX(5px);
+}
+/* ========================= */
+/* VIDEO DEMO */
+/* ========================= */
+
+#demo{
+    padding:80px 8%;
+    text-align:center;
+    background:#f8fffb;
+}
+
+#demo h2{
+    font-size:35px;
+    color:#222;
+    margin-bottom:15px;
+}
+
+#demo p{
+    color:#666;
+    max-width:700px;
+    margin:0 auto 40px;
+    line-height:1.8;
+}
+
+.video-container{
+    width:100%;
+    max-width:900px;
+    margin:auto;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 20px 45px rgba(0,0,0,.15);
+}
+
+.video-container video{
+    width:100%;
+    display:block;
+}
+/* FAQ */
+
+.faq-section{
+    padding:90px 8%;
+    background:#f8fff8;
+}
+
+.faq-section .section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.faq-section h2{
+    font-size:36px;
+    color:#27AE60;
+    margin-bottom:10px;
+}
+
+.faq-section p{
+    color:#666;
+}
+
+.faq-item{
+    max-width:850px;
+    margin:15px auto;
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.faq-question{
+    width:100%;
+    border:none;
+    background:#fff;
+    padding:22px 25px;
+    text-align:left;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    transition:.3s;
+}
+
+.faq-question:hover{
+    background:#27AE60;
+    color:white;
+}
+
+.faq-question span{
+    font-size:28px;
+    transition:.3s;
+}
+
+.faq-answer{
+    max-height:0;
+    overflow:hidden;
+    transition:max-height .4s ease;
+    background:#f9f9f9;
+}
+
+.faq-answer p{
+    padding:20px 25px;
+    color:#555;
+    line-height:1.7;
+}
+
+.faq-item.active .faq-answer{
+    max-height:200px;
+}
+
+.faq-item.active .faq-question span{
+    transform:rotate(45deg);
+}
+/* Paket */
+
+.pricing-card{
+    background:#fff;
+    padding:35px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,.1);
+    position:relative;
+    transition:.3s;
+}
+
+.pricing-card:hover{
+    transform:translateY(-10px);
+}
+
+.pricing-card h1{
+    color:#27AE60;
+    font-size:42px;
+    margin:15px 0;
+}
+
+.pricing-card p{
+    color:#777;
+}
+
+.pricing-card ul{
+    list-style:none;
+    margin:25px 0;
+    text-align:left;
+}
+
+.pricing-card ul li{
+    margin:12px 0;
+}
+
+.vip{
+    border:4px solid gold;
+    transform:scale(1.05);
+}
+
+.best{
+    position:absolute;
+    top:-15px;
+    left:50%;
+    transform:translateX(-50%);
+    background:#FF9800;
+    color:#fff;
+    padding:8px 20px;
+    border-radius:30px;
+    font-size:13px;
+    font-weight:bold;
+}
+    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Calistung</title>
+<video controls poster="gambar/poster.jpg">
+    <source src="video/demo.mp4" type="video/mp4">
+</video>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}
+html{scroll-behavior:smooth}
+body{
+background:
+radial-gradient(circle at 10% 15%,rgba(255,255,255,.95) 0 45px,transparent 46px),
+radial-gradient(circle at 80% 12%,rgba(255,255,255,.95) 0 60px,transparent 61px),
+radial-gradient(circle at 30% 65%,rgba(255,255,255,.8) 0 50px,transparent 51px),
+linear-gradient(180deg,#8ED8FF 0%,#CFF6FF 35%,#E9FFE8 70%,#B9F7A8 100%);
+color:#333;overflow-x:hidden;position:relative}
+body:before{content:"☀️";position:fixed;top:20px;right:30px;font-size:90px;animation:sun 5s ease-in-out infinite;pointer-events:none}
+body:after{content:"☁️   ☁️   ☁️";position:fixed;top:70px;left:-30%;font-size:64px;animation:cloud 30s linear infinite;pointer-events:none}
+@keyframes sun{50%{transform:rotate(15deg) scale(1.08)}}
+@keyframes cloud{to{transform:translateX(170vw)}}
+.grass-bg{position:fixed;left:0;right:0;bottom:0;height:90px;background:repeating-linear-gradient(90deg,#4fcf5c 0 10px,#72e46d 10px 20px);clip-path:polygon(0 100%,2% 40%,4% 100%,6% 30%,8% 100%,10% 40%,12% 100%,100% 100%);z-index:-1}
+.floating{position:fixed;font-size:34px;opacity:.75;animation:floatUp 16s linear infinite;pointer-events:none}
+.f1{left:8%;bottom:-40px}.f2{left:28%;bottom:-60px;animation-delay:3s}.f3{left:55%;bottom:-50px;animation-delay:6s}.f4{left:82%;bottom:-40px;animation-delay:9s}
+@keyframes floatUp{to{transform:translateY(-120vh) rotate(20deg)}}
+header{position:fixed;top:0;width:100%;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;background:#ffffffdd;backdrop-filter:blur(10px);box-shadow:0 4px 15px #0002;z-index:10}
+.logo{font-size:30px;font-weight:700;color:#27AE60}
+nav a{text-decoration:none;color:#333;margin:0 10px}
+.btn{background:#27AE60;color:#fff;padding:12px 22px;border-radius:30px;text-decoration:none}
+.hero{padding:130px 7% 90px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;background:linear-gradient(135deg,#edfff4,#fff)}
+.hero h1{font-size:48px;color:#27AE60}.hero p{margin:20px 0;line-height:1.7}
+.phone{width:270px;height:520px;background:#27AE60;border-radius:35px;color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center;font-size:24px;animation:f 3s infinite}
+.phone span{font-size:80px}
+@keyframes f{50%{transform:translateY(-12px)}}
+section{padding:70px 7%}.title{text-align:center;color:#27AE60;margin-bottom:30px;font-size:34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card,.stat{padding:24px;border-radius:25px;text-align:center;box-shadow:0 8px 18px #0001;transition:.3s}
+.card:hover,.stat:hover{transform:translateY(-8px)}
+.card:nth-child(6n+1){background:#FFF6A9}.card:nth-child(6n+2){background:#FFD8E8}.card:nth-child(6n+3){background:#CFF4FF}.card:nth-child(6n+4){background:#D8FFD7}.card:nth-child(6n+5){background:#FFE6C7}.card:nth-child(6n){background:#F0DEFF}
+.character{font-size:70px;animation:b 2s infinite}
+@keyframes b{50%{transform:translateY(-10px)}}
+.card p{margin-top:10px;line-height:1.6}
+.stat{background:#27AE60;color:#fff}
+details{background:#fff;padding:15px;border-radius:12px;margin:10px 0}
+footer{background:#222;color:#fff;text-align:center;padding:25px}
+.hidden{opacity:0;transform:translateY(30px);transition:1s}.show{opacity:1;transform:none}
+@media(max-width:768px){.hero{grid-template-columns:1fr;text-align:center}nav{display:none}.hero h1{font-size:36px}}
+</style></head><body>
+<div class="grass-bg"></div>
+<div class="floating f1">🦋</div>
+<div class="floating f2">⭐</div>
+<div class="floating f3">🎈</div>
+<div class="floating f4">🌸</div>
+<section id="hero" class="hero">
+
+<div class="hero-content">
+
+<span class="badge">
+⭐ Aplikasi Edukasi Anak Indonesia
+</span>
+
+<h1>
+Belajar Membaca, Menulis & Berhitung
+<span style="color:#FF9800;">Lebih Menyenangkan</span>
+</h1>
+
+<p>
+My Calistung membantu anak belajar membaca, menulis,
+dan berhitung melalui permainan interaktif, karakter lucu,
+serta materi yang mudah dipahami.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#download" class="btn">
+📥 Download APK
+</a>
+
+<a href="#fitur" class="btn-outline">
+▶ Lihat Fitur
+</a>
+
+</div>
+
+<div class="hero-rating">
+
+⭐⭐⭐⭐⭐
+
+<span>4.9/5 dari 5.000+ pengguna</span>
+
+</div>
+
+</div>
+
+<div class="phone">
+
+<div class="screen">
+
+<h3>📚 My Calistung</h3>
+
+<div class="menu-item">
+📖 Belajar Membaca
+</div>
+
+<div class="menu-item">
+✍️ Belajar Menulis
+</div>
+
+<div class="menu-item">
+🔢 Belajar Berhitung
+</div>
+
+<div class="menu-item">
+🎮 Game Edukasi
+</div>
+
+<div class="menu-item">
+🏆 Kumpulkan Bintang
+</div>
+
+</div>
+
+</div>
+
+</section>
+<header><div class="logo">My Calistung</div><nav class="navbar">
+    <a href="#hero">Home</a>
+    <a href="#karakter">Karakter</a>
+    <a href="#fitur">Fitur</a>
+    <a href="#demo">Demo</a>
+    <a href="#testimoni">Testimoni</a>
+    <a href="#paket">Harga</a>
+    <a href="#faq">FAQ</a>
+    <a href="#kontak">Kontak</a>
+
+    <a href="#download" class="btn-nav">
+        Download APK
+    </a>
+</nav></header>
+
+
+<section id="karakter" class="hidden">
+<h2 class="title">Teman Belajar</h2>
+<div class="grid">
+<div class="card"><div class="character">🐻</div><h3>Bimo</h3><p>Berani, ramah, dan suka membantu teman belajar membaca.</p></div>
+<div class="card"><div class="character">🐰</div><h3>Lili</h3><p>Kelinci ceria yang menemani latihan menulis setiap hari.</p></div>
+<div class="card"><div class="character">🦁</div><h3>Leo</h3><p>Singa pemberani yang mengajak berhitung dengan seru.</p></div>
+<div class="card"><div class="character">🦉</div><h3>Uli</h3><p>Burung hantu pintar yang memberikan teka-teki menyenangkan.</p></div>
+</div>
+</section>
+
+<section id="motivasi" class="hidden">
+<h2 class="title">🌟 Motivasi Hari Ini 🌟</h2>
+<div class="grid">
+<div class="card"><div class="character">😊</div><h3>Aku Pasti Bisa!</h3><p>Setiap hari aku belajar sedikit demi sedikit dan menjadi semakin pintar.</p></div>
+<div class="card"><div class="character">🌈</div><h3>Jangan Menyerah</h3><p>Kalau belum bisa hari ini, besok kita coba lagi.</p></div>
+<div class="card"><div class="character">⭐</div><h3>Hebat!</h3><p>Terima kasih sudah belajar hari ini. Kamu luar biasa!</p></div>
+<div class="card"><div class="character">🎈</div><h3>Belajar Itu Seru</h3><p>Belajar sambil bermain membuat hari menjadi menyenangkan.</p></div>
+<div class="card"><div class="character">🏆</div><h3>Raih Bintang</h3><p>Kumpulkan bintang setiap selesai belajar.</p></div>
+<div class="card"><div class="character">❤️</div><h3>Anak Hebat</h3><p>Tersenyumlah, berdoalah, lalu belajar dengan semangat!</p></div>
+</div></section>
+
+<section id="fitur" class="hidden">
+
+<h2 class="title">Fitur Lengkap</h2>
+
+<div class="grid">
+
+<div class="card fitur-card"
+data-title="Belajar Membaca"
+data-icon="📖"
+data-desc="Belajar mengenal huruf, mengeja kata, dan membaca kalimat sederhana dengan cara yang menyenangkan.">
+📖
+<h3>Membaca</h3>
+</div>
+
+<div class="card fitur-card"
+data-title="Belajar Menulis"
+data-icon="✍️"
+data-desc="Latihan menulis huruf, angka, dan kata dengan panduan langkah demi langkah.">
+✍️
+<h3>Menulis</h3>
+</div>
+
+<div class="card fitur-card"
+data-title="Belajar Berhitung"
+data-icon="🔢"
+data-desc="Belajar penjumlahan, pengurangan, perkalian, dan pembagian melalui permainan.">
+🔢
+<h3>Berhitung</h3>
+</div>
+
+<div class="card fitur-card"
+data-title="Game Edukasi"
+data-icon="🎮"
+data-desc="Permainan edukatif untuk melatih konsentrasi dan daya ingat anak.">
+🎮
+<h3>Game Edukasi</h3>
+</div>
+
+<div class="card fitur-card"
+data-title="Puzzle"
+data-icon="🧩"
+data-desc="Susun gambar sambil melatih logika dan kreativitas.">
+🧩
+<h3>Puzzle</h3>
+</div>
+
+<div class="card fitur-card"
+data-title="Mewarnai"
+data-icon="🎨"
+data-desc="Belajar mengenal warna dengan aktivitas mewarnai yang seru.">
+🎨
+<h3>Mewarnai</h3>
+</div>
+
+<div class="card fitur-card"
+data-title="Lagu Anak"
+data-icon="🎵"
+data-desc="Kumpulan lagu anak Indonesia yang edukatif dan menyenangkan.">
+🎵
+<h3>Lagu Anak</h3>
+</div>
+
+<div class="card fitur-card"
+data-title="Hadiah Bintang"
+data-icon="🏆"
+data-desc="Anak mendapatkan bintang setiap menyelesaikan materi belajar.">
+🏆
+<h3>Hadiah Bintang</h3>
+</div>
+
+</div>
+
+</section>
+<!-- Demo Video -->
+<section id="demo" class="hidden">
+
+    <div class="section-header">
+        <span class="badge">🎥 Demo Aplikasi</span>
+        <h2>Lihat Cara Kerja My Calistung</h2>
+        <p>
+            Tonton video singkat mengenai fitur-fitur aplikasi
+            My Calistung untuk membantu anak belajar membaca,
+            menulis, dan berhitung dengan menyenangkan.
+        </p>
+    </div>
+
+    <div class="video-container">
+
+        <video controls poster="c:\Users\SPC STYLE 3\Downloads\2026-06-23_22-37-40_Lumina_1.mp4">
+            <source src="c:\Users\SPC STYLE 3\Downloads\2026-06-23_22-37-40_Lumina_1.mp4" type="video/mp4">
+            Browser Anda tidak mendukung video.
+        </video>
+
+    </div>
+
+</section>
+<!-- ================= PAKET ================= -->
+<section id="paket" class="pricing">
+
+    <div class="section-title">
+        <h2>Pilih Paket Belajar</h2>
+        <p>Nikmati pengalaman belajar yang lebih menyenangkan bersama My Calistung.</p>
+    </div>
+
+    <div class="pricing-container">
+
+        <!-- Paket Standar -->
+        <div class="price-card">
+
+            <h3>📘 Standar</h3>
+
+            <h1>Gratis</h1>
+
+            <ul>
+                <li>✅ Materi Dasar</li>
+                <li>✅ Belajar Membaca</li>
+                <li>✅ Belajar Menulis</li>
+                <li>✅ Belajar Berhitung</li>
+                <li>✅ Game Edukasi Terbatas</li>
+                <li>❌ Semua Karakter</li>
+                <li>❌ Laporan Orang Tua</li>
+                <li>❌ Update Premium</li>
+            </ul>
+
+            <button onclick="pilihStandar()">
+                Gunakan Sekarang
+            </button>
+
+        </div>
+
+        <!-- Paket VIP -->
+        <div class="price-card vip">
+
+            <span class="badge-vip">
+                ⭐ TERLARIS
+            </span>
+
+            <h3>👑 VIP</h3>
+
+            <h1>Rp59.000</h1>
+
+            <p>/bulan</p>
+
+            <ul>
+                <li>✅ Semua Materi</li>
+                <li>✅ Semua Karakter</li>
+                <li>✅ Voice Interaktif</li>
+                <li>✅ Semua Game Edukasi</li>
+                <li>✅ Laporan Orang Tua</li>
+                <li>✅ Update Selamanya</li>
+                <li>✅ Tanpa Iklan</li>
+                <li>✅ Sertifikat Belajar</li>
+            </ul>
+
+            <button onclick="beliVIP()">
+                Upgrade ke VIP
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+  
+<!-- FAQ -->
+<section id="faq" class="faq-section">
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Pertanyaan yang Sering Diajukan</h2>
+            <p>Temukan jawaban atas pertanyaan mengenai aplikasi My Calistung.</p>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Apa itu My Calistung?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>My Calistung adalah aplikasi pembelajaran interaktif yang membantu anak belajar membaca, menulis, dan berhitung melalui permainan edukatif yang menyenangkan.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Untuk usia berapa aplikasi ini?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>My Calistung dirancang khusus untuk anak usia 4 hingga 8 tahun, cocok digunakan oleh siswa PAUD, TK, dan SD kelas awal.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Apakah aplikasi dapat digunakan tanpa internet?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>Ya. Sebagian besar materi pembelajaran dapat digunakan secara offline setelah aplikasi diunduh.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Apakah tersedia suara dan animasi?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>Tentu. Setiap materi dilengkapi dengan suara pelafalan, animasi menarik, serta karakter interaktif agar anak lebih mudah memahami materi.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Apakah orang tua dapat memantau perkembangan anak?
+                <span>+</span>
+            </button>
+            <div class="faq-answer">
+                <p>Ya. Orang tua dapat melihat hasil latihan, nilai kuis, dan perkembangan belajar anak melalui menu laporan.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+<section id="testimoni" class="hidden">
+
+<h2 class="title">💬 Testimoni Orang Tua</h2>
+
+<div class="grid">
+
+<div class="card">
+<div class="character">👩</div>
+<h3>Ibu Rina</h3>
+<p>
+⭐⭐⭐⭐⭐<br><br>
+"Anak saya jadi lebih semangat belajar membaca.
+Fitur game dan suaranya membuat belajar terasa menyenangkan."
+</p>
+</div>
+
+<div class="card">
+<div class="character">👨</div>
+<h3>Pak Andi</h3>
+<p>
+⭐⭐⭐⭐⭐<br><br>
+"My Calistung sangat membantu mengenalkan huruf dan angka.
+Tampilannya menarik dan mudah digunakan."
+</p>
+</div>
+
+<div class="card">
+<div class="character">👩‍👧</div>
+<h3>Ibu Sinta</h3>
+<p>
+⭐⭐⭐⭐⭐<br><br>
+"Puzzle dan latihan berhitung membuat anak tidak cepat bosan.
+Setiap hari selalu ingin belajar."
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="hidden"><h2 class="title">Statistik</h2><div class="grid"><div class="stat"><h2>5000+</h2><p>Anak</p></div><div class="stat"><h2>150+</h2><p>Materi</p></div><div class="stat"><h2>100+</h2><p>Game</p></div></div></section>
+
+
+<section id="kontak" class="contact-section hidden">
+
+<h2>📞 Hubungi Kami</h2>
+
+<p class="subtitle">
+Kami siap membantu Ayah, Bunda, dan Adik kapan saja.
+</p>
+
+<div class="contact-grid">
+
+<div class="contact-card">
+<div class="icon">📧</div>
+<h3>Email</h3>
+<p>info@mycalistung.com</p>
+</div>
+
+<div class="contact-card">
+<div class="icon">📱</div>
+<h3>WhatsApp</h3>
+<p>+62 812-3456-7890</p>
+</div>
+
+<div class="contact-card">
+<div class="icon">📍</div>
+<h3>Alamat</h3>
+<p>Jl. Pendidikan No.123<br>Indonesia</p>
+</div>
+
+<div class="contact-card">
+<div class="icon">🌐</div>
+<h3>Media Sosial</h3>
+<p>
+Facebook<br>
+Instagram<br>
+YouTube
+</p>
+</div>
+
+</div>
+
+</section>
+<section id="download" class="hidden">
+    <h2 class="title">📲 Download My Calistung</h2>
+
+    <div style="text-align:center">
+
+        <p style="margin-bottom:25px;font-size:18px">
+            Download aplikasi sekarang dan mulai belajar dengan menyenangkan.
+        </p>
+
+        <a href="MyCalistung.apk"
+           class="btn"
+           download>
+           📥 Download APK
+        </a>
+
+    </div>
+</section>
+<div id="fiturModal" class="modal">
+
+<div class="modal-content">
+
+<span class="close">&times;</span>
+
+<div id="modalIcon" style="font-size:70px"></div>
+
+<h2 id="modalTitle"></h2>
+
+<p id="modalDesc"></p>
+
+<div id="readingArea" style="display:none">
+
+<h2 id="huruf" style="font-size:70px;color:#27AE60">A</h2>
+
+<h3 id="ejaan">A = Ayam</h3>
+
+<button class="btn" id="nextLetter">
+Huruf Berikutnya
+</button>
+
+</div>
+
+<div id="puzzleArea" style="display:none">
+
+<h2>Susun Huruf</h2>
+
+<p id="kataTarget"></p>
+
+<div id="hurufAcak"></div>
+
+<p id="hasilPuzzle"></p>
+
+</div>
+
+<button class="btn" id="mulaiBtn">
+Mulai
+</button>
+
+
+</div>
+
+</div>
+<footer>©2026 My Calistung 🌈</footer>
+<script>
+    const kata="KUCING";
+
+const target=document.getElementById("kataTarget");
+
+const acak=document.getElementById("hurufAcak");
+
+const hasil=document.getElementById("hasilPuzzle");
+
+let jawaban="";
+
+function buatPuzzle(){
+
+jawaban="";
+
+hasil.innerHTML="";
+
+target.innerHTML="Susun kata : 🐱";
+
+acak.innerHTML="";
+
+let huruf=[..."KUCING"];
+
+huruf.sort(()=>Math.random()-0.5);
+
+huruf.forEach(h=>{
+
+const btn=document.createElement("button");
+
+btn.innerHTML=h;
+
+btn.className="btn";
+
+btn.style.margin="5px";
+
+btn.onclick=()=>{
+
+jawaban+=h;
+
+hasil.innerHTML=jawaban;
+
+if(jawaban=="KUCING"){
+
+setTimeout(()=>{
+
+alert("🎉 Hebat! Jawaban Benar!");
+
+},300);
+
+}
+
+};
+
+acak.appendChild(btn);
+
+});
+
+}
+    document.getElementById("mulaiBtn").onclick=()=>{
+
+if(title.innerHTML=="Belajar Membaca"){
+
+readingArea.style.display="block";
+
+tampilHuruf();
+
+}
+
+if(title.innerHTML=="Puzzle"){
+
+document.getElementById("puzzleArea").style.display="block";
+
+buatPuzzle();
+
+}
+
+}
+    const modal = document.getElementById("fiturModal");
+
+const title = document.getElementById("modalTitle");
+const icon = document.getElementById("modalIcon");
+const desc = document.getElementById("modalDesc");
+
+document.querySelectorAll(".fitur-card").forEach(card=>{
+
+card.onclick=()=>{
+
+title.innerText=card.dataset.title;
+
+icon.innerText=card.dataset.icon;
+
+desc.innerText=card.dataset.desc;
+
+modal.style.display="flex";
+readingArea.style.display="none";
+document.getElementById("puzzleArea").style.display="none";
+
+}
+
+});
+
+document.querySelector(".close").onclick=()=>{
+
+modal.style.display="none";
+
+}
+
+window.onclick=(e)=>{
+
+if(e.target==modal){
+
+modal.style.display="none";
+
+}
+
+}
+const observer = new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+        if(entry.isIntersecting){
+            entry.target.classList.add("show");
+        }
+    });
+});
+
+document.querySelectorAll(".hidden").forEach(el=>{
+    observer.observe(el);
+});
+
+//=============================
+// Suara Karakter
+//=============================
+
+const cards = document.querySelectorAll("#karakter .card");
+
+cards.forEach(card=>{
+
+    card.addEventListener("click",()=>{
+
+        speechSynthesis.cancel();
+
+        cards.forEach(c=>c.classList.remove("speaking"));
+        card.classList.add("speaking");
+
+        const nama = card.querySelector("h3").innerText;
+        const teks = card.querySelector("p").innerText;
+
+        const suara = new SpeechSynthesisUtterance(
+            "Halo, aku " + nama + ". " + teks
+        );
+
+        suara.lang = "id-ID";
+        suara.rate = 0.9;
+        suara.pitch = 1.2;
+        suara.volume = 1;
+
+        suara.onend = ()=>{
+            card.classList.remove("speaking");
+        };
+
+        speechSynthesis.speak(suara);
+
+    });
+
+});
+const huruf=[
+["A","Ayam"],
+["B","Bola"],
+["C","Ceri"],
+["D","Domba"],
+["E","Elang"],
+["F","Foto"],
+["G","Gajah"],
+["H","Harimau"]
+];
+
+let indexHuruf=0;
+
+const readingArea=document.getElementById("readingArea");
+
+const hurufText=document.getElementById("huruf");
+
+const ejaan=document.getElementById("ejaan");
+
+function tampilHuruf(){
+
+hurufText.innerHTML=huruf[indexHuruf][0];
+
+ejaan.innerHTML=huruf[indexHuruf][0]+" = "+huruf[indexHuruf][1];
+
+const suara=new SpeechSynthesisUtterance(
+
+huruf[indexHuruf][0]+". "+huruf[indexHuruf][1]
+
+);
+
+suara.lang="id-ID";
+
+speechSynthesis.speak(suara);
+
+}
+
+document.getElementById("nextLetter").onclick=()=>{
+
+indexHuruf++;
+
+if(indexHuruf>=huruf.length){
+
+indexHuruf=0;
+
+}
+
+tampilHuruf();
+
+}
+</script>
+<script>
+document.querySelectorAll(".pricing-card .btn").forEach(btn=>{
+
+btn.onclick=function(e){
+
+e.preventDefault();
+
+let paket=this.parentElement.querySelector("h3").innerText;
+
+alert("Anda memilih paket " + paket);
+
+}
+
+});
+</script>
+<script>
+
+function pilihStandar(){
+    alert("Anda memilih Paket Standar.\nSelamat belajar bersama My Calistung!");
+}
+
+function beliVIP(){
+
+    const konfirmasi = confirm(
+        "Upgrade ke Paket VIP?\n\nHarga: Rp59.000/bulan"
+    );
+
+    if(konfirmasi){
+
+        alert(
+            "Terima kasih!\n\nFitur pembayaran akan segera tersedia."
+        );
+
+    }
+
+}
+
+</script>
+<!-- ================= POPUP PEMBELIAN ================= -->
+
+<div id="vipModal" class="modal">
+
+    <div class="modal-content">
+
+        <span class="close" onclick="tutupVIP()">&times;</span>
+
+        <h2>👑 Upgrade ke VIP</h2>
+
+        <p>Nikmati semua fitur premium My Calistung.</p>
+
+        <h1>Rp59.000 <small>/bulan</small></h1>
+
+        <hr>
+
+        <h3>Pilih Metode Pembayaran</h3>
+
+        <div class="payment-list">
+
+            <button class="pay-btn">💳 QRIS</button>
+
+            <button class="pay-btn">🟣 DANA</button>
+
+            <button class="pay-btn">🟢 GoPay</button>
+
+            <button class="pay-btn">🔵 OVO</button>
+
+            <button class="pay-btn">🏦 Transfer Bank</button>
+
+        </div>
+
+        <button class="buy-now" onclick="prosesVIP()">
+
+            Bayar Sekarang
+
+        </button>
+
+    </div>
+
+</div>
+<script>
+
+function beliVIP(){
+
+document.getElementById("vipModal").style.display="flex";
+
+}
+
+function tutupVIP(){
+
+document.getElementById("vipModal").style.display="none";
+
+}
+
+window.onclick=function(event){
+
+let modal=document.getElementById("vipModal");
+
+if(event.target==modal){
+
+modal.style.display="none";
+
+}
+
+}
+
+function prosesVIP(){
+
+alert("Terima kasih telah memilih Paket VIP.\n\nSelanjutnya Anda akan diarahkan ke halaman pembayaran.");
+
+}
+
+</script>
+</body></html> 
